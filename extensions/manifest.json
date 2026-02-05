@@ -1,9 +1,0 @@
-{
-  "manifest_version": 3,
-  "name": "AI Resume ATS Checker",
-  "description": "Analyze resume ATS compatibility using AI",
-  "version": "1.0",
-  "action": {
-    "default_popup": "popup.html"
-  }
-}
