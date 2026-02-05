@@ -3,7 +3,7 @@ ATS Resume Checker using LLM (GROQ)
 
 # ATS Resume Checker
 
-FastAPI-based ATS resume analysis tool using LLMs (SambaNova).
+FastAPI-based ATS resume analysis tool using LLMs (GROQ).
 
 ## Features
 - Resume vs Job Description analysis
