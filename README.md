@@ -12,7 +12,7 @@ FastAPI-based ATS resume analysis tool using LLMs (GROQ).
 
 ## Tech Stack
 - FastAPI
-- OpenAI SDK (SambaNova-compatible)
+- OpenAI SDK (Groq-compatible)
 - Python
 
 ## Setup
