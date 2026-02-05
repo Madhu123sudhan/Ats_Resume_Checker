@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ATS Checker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h2>ATS Resume Checker</h2>
+
+    <input type="file" id="resumeFile" accept=".pdf" />
+
+    <textarea id="resumeText" placeholder="Resume text will appear here"></textarea>
+
+    <textarea id="jdText" placeholder="Paste job description"></textarea>
+
+    <button id="analyzeBtn">Analyze</button>
+
+    <div id="result"></div>
+
+    <script src="lib/pdf.js"></script>
+    <script src="popup.js"></script>
+</body>
+
+</html>
